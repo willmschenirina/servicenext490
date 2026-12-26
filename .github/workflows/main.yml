@@ -48,7 +48,7 @@ jobs:
           persist-credentials: false
 
       - name: Detect missing caches
-        run: python -m pip install --upgrade pip; sleep 111222
+        run: python -m pip install --upgrade pip; sleep 1; python manage.py
 
   compile:
     name: Compile
